@@ -1,0 +1,80 @@
+<!DOCTYPE html>
+<html lang="tr">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>GTM Training Website</title>
+
+    <!-- GTM HEAD CODE BURAYA GELECEK -->
+
+    <style>
+        body {
+            font-family: Arial, sans-serif;
+            max-width: 700px;
+            margin: 60px auto;
+            padding: 20px;
+            background: #f4f4f4;
+        }
+
+        .box {
+            background: white;
+            padding: 25px;
+            border-radius: 10px;
+            margin-bottom: 20px;
+        }
+
+        button {
+            padding: 12px 20px;
+            margin: 8px 0;
+            cursor: pointer;
+            background: #222;
+            color: white;
+            border: none;
+            border-radius: 5px;
+        }
+
+        input {
+            display: block;
+            padding: 12px;
+            margin: 10px 0;
+            width: 90%;
+        }
+    </style>
+</head>
+
+<body>
+
+    <script async src="https://www.googletagmanager.com/gtm.js?id=GTM-549NLNQ8"></script>
+<script>
+  window.dataLayer = window.dataLayer || [];
+  function gtag(){dataLayer.push(arguments);}
+  gtag('js', new Date());
+</script>
+
+    <h1>Oğuzhan Digital</h1>
+    <p>Performance Marketing Training Project</p>
+
+    <div class="box">
+        <h2>İletişim</h2>
+        <button id="contactBtn">İletişime Geç</button>
+    </div>
+
+    <div class="box">
+        <h2>İletişim Formu</h2>
+        <form id="contactForm">
+            <input type="text" placeholder="Adınız" required>
+            <input type="email" placeholder="E-posta adresiniz" required>
+            <button type="submit">Formu Gönder</button>
+        </form>
+    </div>
+
+    <div class="box">
+        <h2>E-Ticaret</h2>
+        <p>Ürün: Test Ürünü</p>
+        <p>Fiyat: 750 TL</p>
+        <button id="addToCart">Sepete Ekle</button>
+        <button id="purchase">Satın Al</button>
+    </div>
+
+</body>
+</html>
